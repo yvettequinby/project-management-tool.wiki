@@ -4,6 +4,7 @@ The project is a web-based personal project management tool.
 
 ## Requirements
 Java 8
+
 Maven
 
 ## IDE
@@ -11,5 +12,6 @@ If you are using an IDE to view this project, you should enable relevant Lombok 
 
 ## H2
 Console: http://localhost:8080/h2-console/
+
 JDBC URL: jdbc:h2:mem:testdb
 
